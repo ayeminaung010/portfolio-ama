@@ -1,0 +1,25 @@
+.animoGradientBorder {
+  display: inline-block;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 2px;
+  margin-bottom: -2px;
+  cursor: pointer;
+  color: #fff;
+}
+.animoGradientBorder::before {
+  position: absolute;
+  z-index: -1;
+  content: "";
+  left: 0;
+  bottom: 0;
+  width: 50%;
+  height: 3px;
+  background: linear-gradient(to right, #f39c12, #474e51);
+  transition: transform 0.3s ease-in-out;
+  transform: translateX(-101%);
+}
+.animoGradientBorder:hover::before {
+  transform: translateX(0);
+}
+
