@@ -1,4 +1,5 @@
 "use client"
+import Typing from "@/components/Typing/Typing";
 import FacebookIcon from "@mui/icons-material/Facebook";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import LinkedInIcon from "@mui/icons-material/LinkedIn";
@@ -8,13 +9,14 @@ import { IconButton, Stack, Typography } from "@mui/material";
 
 export default function Home() {
   return (
-    <main className="container mx-auto flex justify-center  items-center">
+    <main className="container mx-auto flex my-24 justify-center  items-center">
       <Stack className=" ">
         <Typography variant="h1" className=" font-bold " gutterBottom>
           Aye Min Aung
         </Typography>
         <Typography variant="h4" className=" font-bold " gutterBottom>
-          I&apos;m a Developer
+          {/* I&apos;m a Developer */}
+          <Typing/>
         </Typography>
         <Stack direction="row" spacing={2}>
           <IconButton

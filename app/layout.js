@@ -1,4 +1,4 @@
-import Header from "@/components/Header";
+import Header from "@/components/Header/Header";
 import { Fira_Sans } from "next/font/google";
 import Head from "next/head";
 import Provider from "./Provider";
