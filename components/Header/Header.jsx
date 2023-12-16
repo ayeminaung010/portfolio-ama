@@ -7,6 +7,7 @@ import "./Header.min.css";
 import { usePathname } from "next/navigation";
 import Hamburger from "./Hamburger";
 import NavDeskstop from "./NavDeskstop";
+import Link from "next/link";
 
 const Header = () => {
   const { theme , setTheme} = useTheme();
@@ -24,9 +25,11 @@ const Header = () => {
   };
   return (
     <nav className="  container mx-auto  text-white py-6 border-b border-b-white ">
-      <div className="flex flex-wrap justify-between">
+      <div className="flex flex-wrap items-center justify-between">
         <div className="">
+          <Link href="/">
           <span className=" font-bold  text-xl"> &lt; AYE MIN AUNG &gt;</span>
+          </Link>
         </div>
         <div className="">
           <NavDeskstop toggleDarkMode={toggleDarkMode} pathname={pathname} isDarkMode={isDarkMode} setDarkMode={setDarkMode}  />

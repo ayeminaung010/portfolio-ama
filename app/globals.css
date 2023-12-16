@@ -7,6 +7,6 @@
         @apply border-b-4 border-gold
     }
     .mobileNavItem {
-        @apply py-5 rounded-md border-r border-b border-white  hover:shadow-md hover:text-gold duration-200 transition-all
+        @apply py-2 rounded-md border-r border-b border-white  hover:shadow-md hover:text-gold duration-200 transition-all
     }
 }

@@ -1,4 +1,5 @@
 "use client"
+import { CssBaseline } from '@mui/material'
 import { ThemeProvider } from 'next-themes'
 
 const Provider = ({children}) => {
