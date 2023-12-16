@@ -23,3 +23,14 @@
   transform: translateX(0);
 }
 
+.hbgContainer{
+  flex-direction: column;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.line{
+  width: 40px !important;
+  height: 2px !important;
+  background-color: #000000;
+}

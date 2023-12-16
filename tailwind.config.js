@@ -29,6 +29,8 @@ module.exports = {
       danger: "#e74c3c",
       warning: "#f1c40f",
       info: "#3498db",
+      white: "#ffffff",
+      // secondary : ""
     },
   },
   plugins: [],
