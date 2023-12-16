@@ -8,7 +8,7 @@ const Index = () => {
     <Stack className=' container'>
         <Title title={"Skills"}/>
         <Typography variant='h6' mt={3} textAlign={'center'} >
-            I love to learn new things and experiment with new technologies.
+        I have a passion for continuous learning and a strong foundation in various languages, frameworks, and technologies.
         </Typography>
         <Typography variant='h6'  textAlign={'center'} >
         These are some of the major languages, technologies, tools and platforms I have worked with:

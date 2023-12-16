@@ -8,8 +8,8 @@ const Index = () => {
     <Stack>
       <Title title="About" />
       <div className="container">
-        <Grid container spacing={2} mt={10}>
-          <Grid item xs={6}>
+        <Grid container spacing={2} mt={5}>
+          <Grid item xs={12} >
             <Typography variant="p">
               My name is Aye Min Aung. I am 21 years old. As a junior web
               developer with strong foundation in HTML, CSS, JavaScript, I am
@@ -23,16 +23,14 @@ const Index = () => {
           <Grid
             container
             item
-            xs={6}
+            xs={12} 
             justifyContent="center"
             alignItems="center"
           >
-            <Image
-              src="/images/cat_photo.jpg"
-              width={350}
-              height={200}
-              alt="profile image"
-            />
+            <Image src="/svg/computer.svg"
+            width={350}
+            height={200}
+            alt="profile image"/>
           </Grid>
         </Grid>
       </div>
