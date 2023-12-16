@@ -9,4 +9,7 @@
     .mobileNavItem {
         @apply py-2 rounded-md border-r border-b border-white  hover:shadow-md hover:text-gold duration-200 transition-all
     }
+    .badge{
+        @apply py-1 px-3 bg-gold rounded-full
+    }
 }

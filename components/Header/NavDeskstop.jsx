@@ -4,10 +4,10 @@ const { default: Link } = require("next/link");
 
 const NavDeskstop = ({pathname,isDarkMode,setDarkMode,toggleDarkMode}) => {
   return (
-    <ul className=" lg:flex flex-wrap gap-10 hidden ">
+    <ul className=" lg:flex flex-wrap gap-10 hidden text-black dark:text-white  ">
       <Link
         href={"/"}
-        className={`animoGradientBorder ${pathname === "/" && "active"}`}
+        className={`animoGradientBorder ${pathname === "/" && "active"}  `}
       >
         <li>Home</li>
       </Link>

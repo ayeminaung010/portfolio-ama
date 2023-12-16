@@ -24,11 +24,11 @@ const Header = () => {
     }
   };
   return (
-    <nav className="  container mx-auto  text-white py-6 border-b border-b-white ">
+    <nav className="  container mx-auto  text-white py-6 border-b border-b-black dark:border-b-white  ">
       <div className="flex flex-wrap items-center justify-between">
         <div className="">
           <Link href="/">
-          <span className=" font-bold  text-xl"> &lt; AYE MIN AUNG &gt;</span>
+          <span className=" font-bold text-black dark:text-white  text-xl"> &lt; AYE MIN AUNG &gt;</span>
           </Link>
         </div>
         <div className="">

@@ -1,29 +1,18 @@
 "use client";
-import React from "react";
 import {
   Timeline,
-  TimelineItem,
-  TimelineSeparator,
   TimelineConnector,
   TimelineContent,
   TimelineDot,
+  TimelineItem,
   TimelineOppositeContent,
+  TimelineSeparator,
 } from "@mui/lab";
-import { Typography } from "@mui/material";
+import { Stack, Typography } from "@mui/material";
 
 const EduTimeLine = () => {
   return (
-    <Timeline position="alternate">
-      <TimelineItem>
-        <TimelineOppositeContent color=" text-white">
-          2017-2018
-        </TimelineOppositeContent>
-        <TimelineSeparator>
-          <TimelineDot />
-          <TimelineConnector />
-        </TimelineSeparator>
-        <TimelineContent>Undergraduate </TimelineContent>
-      </TimelineItem>
+    <Timeline position="alternate" className=" mt-5">
       <TimelineItem>
         <TimelineOppositeContent color=" text-white">
           2018-2020
@@ -33,31 +22,60 @@ const EduTimeLine = () => {
           <TimelineConnector />
         </TimelineSeparator>
         <TimelineContent>
-          
-          <Typography variant="h6">
-            Government Technical Institute
-          </Typography>
-          <Typography variant="span">
-            Electronic Communication
-          </Typography>
+          <Typography variant="h6">Government Technical Institute</Typography>
+          <Typography variant="span">Electronic Communication</Typography>
         </TimelineContent>
       </TimelineItem>
-      <TimelineItem>
+
+      <TimelineItem className=" mt-3">
         <TimelineOppositeContent color=" text-white">
-          2022
+          2022 - June
         </TimelineOppositeContent>
         <TimelineSeparator>
           <TimelineDot />
           <TimelineConnector />
         </TimelineSeparator>
         <TimelineContent>
-          
-          <Typography variant="h6">
-            Started Learning Web Development
-          </Typography>
-          <Typography variant="span">
-            C,C++ 
-          </Typography>
+          <Typography variant="h6">Learn Web Development</Typography>
+          <Stack
+            display={"flex"}
+            mt={2}
+            justifyContent={"end"}
+            flexDirection={"row"}
+            gap={1}
+          >
+            <div className=" badge">
+              <Typography variant="em">MMS IT</Typography>
+            </div>
+            <div className=" badge">
+              <Typography variant="em">CodeLab</Typography>
+            </div>
+            <div className=" badge">
+              <Typography variant="em">National Cyber City</Typography>
+            </div>
+          </Stack>
+        </TimelineContent>
+      </TimelineItem>
+
+      <TimelineItem className=" mt-3">
+        <TimelineOppositeContent color=" text-white">
+          2023 - May
+        </TimelineOppositeContent>
+        <TimelineSeparator>
+          <TimelineDot />
+          <TimelineConnector />
+        </TimelineSeparator>
+        <TimelineContent>
+          <Typography variant="h6">Java Web Development</Typography>
+          <Stack display={"flex"}
+          mt={2}
+          justifyContent={"start"}
+          flexDirection={"row"}
+          gap={1}>
+          <div className=" badge">
+              <Typography variant="em">ACE Inspiration</Typography>
+            </div>
+          </Stack>
         </TimelineContent>
       </TimelineItem>
     </Timeline>
