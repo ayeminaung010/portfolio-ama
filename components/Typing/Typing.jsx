@@ -4,12 +4,16 @@ import { TypeAnimation } from 'react-type-animation';
 const Typing = () => {
   return (
     <>  
-        {/* <Typography variant='span' fontSize={"1em"}>I&apos;m </Typography> */}
+        <Typography variant='span' fontSize={"1em"}>I&apos;m </Typography>
         <TypeAnimation
+        className=' text-gold'
         sequence={[
-            "I'm a Web Developer", // Types 'One'
+            "Frontend Developer", // Types 'One'
             2000, // Waits 1s
-            "I'm a Freelancer", // Deletes 'One' and types 'Two'
+            "Backend Developer", // Deletes 'One' and types 'Two'
+            2000, // Waits 2s
+            "Freelance Developer", // Types 'Three' without deleting 'Two'
+            2000,
         ]}
         wrapper="span"
         cursor={true}

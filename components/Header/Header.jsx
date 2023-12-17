@@ -28,7 +28,11 @@ const Header = () => {
       <div className="flex flex-wrap items-center justify-between">
         <div className="">
           <Link href="/">
-          <span className=" font-bold text-black dark:text-white  text-xl"> &lt; AYE MIN AUNG &gt;</span>
+          <span className=" font-bold text-black dark:text-white  text-xl"> 
+          <span className=" text-gold">&lt;</span>
+           {" "} AYE MIN AUNG  {" "}
+           <span className=" text-gold">&gt;</span>
+           </span>
           </Link>
         </div>
         <div className="">

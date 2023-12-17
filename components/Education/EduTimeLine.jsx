@@ -15,28 +15,28 @@ const EduTimeLine = () => {
     <Timeline position="alternate" className=" mt-5">
       <TimelineItem>
         <TimelineOppositeContent color=" text-white">
-          2018-2020
+          2018 - 2020
         </TimelineOppositeContent>
         <TimelineSeparator>
           <TimelineDot />
           <TimelineConnector />
         </TimelineSeparator>
         <TimelineContent>
-          <Typography variant="h6">Government Technical Institute</Typography>
+          <Typography variant="h6" fontWeight={'600'}>Government Technical Institute</Typography>
           <Typography variant="span">Electronic Communication</Typography>
         </TimelineContent>
       </TimelineItem>
 
       <TimelineItem className=" mt-3">
         <TimelineOppositeContent color=" text-white">
-          2022 - June
+          2022 - 2023
         </TimelineOppositeContent>
         <TimelineSeparator>
           <TimelineDot />
           <TimelineConnector />
         </TimelineSeparator>
         <TimelineContent>
-          <Typography variant="h6">Learn Web Development</Typography>
+          <Typography variant="h6" fontWeight={'600'}>Learn Web Development</Typography>
           <Stack
             display={"flex"}
             mt={2}
@@ -59,14 +59,14 @@ const EduTimeLine = () => {
 
       <TimelineItem className=" mt-3">
         <TimelineOppositeContent color=" text-white">
-          2023 - May
+          2023 - present
         </TimelineOppositeContent>
         <TimelineSeparator>
           <TimelineDot />
           <TimelineConnector />
         </TimelineSeparator>
         <TimelineContent>
-          <Typography variant="h6">Java Web Development</Typography>
+          <Typography variant="h6" fontWeight={'600'}>Java Web Development</Typography>
           <Stack display={"flex"}
           mt={2}
           justifyContent={"start"}

@@ -14,7 +14,6 @@ const HeroSection = () => {
       Aye Min Aung
     </Typography>
     <Typography variant="h4" className=" font-bold " gutterBottom>
-      {/* I&apos;m a Developer */}
       <Typing/>
     </Typography>
     <Stack direction="row" spacing={2}>
@@ -23,6 +22,8 @@ const HeroSection = () => {
         size={"large"}
         aria-label="Linkedin"
         style={{ backgroundColor:"#fff" }}
+        href='https://www.linkedin.com/in/aye-min-aung-82886823a/'
+        target="_blank"
       >
         <LinkedInIcon sx={{ fontSize: 30 }} />
       </IconButton>
@@ -31,6 +32,8 @@ const HeroSection = () => {
         size={"large"}
         aria-label="Facebook"
         style={{ backgroundColor:"#fff" }}
+        href='https://www.facebook.com/ama.yasuo/'
+        target="_blank"
       >
         <FacebookIcon sx={{ fontSize: 30 }} />
       </IconButton>
@@ -38,6 +41,8 @@ const HeroSection = () => {
         size={"large"}
         aria-label="GitHub"
         style={{ backgroundColor:"#fff" }}
+        href='https://github.com/ayeminaung010'
+        target="_blank"
       >
         <GitHubIcon sx={{ fontSize: 30 }} />
       </IconButton>
@@ -46,6 +51,8 @@ const HeroSection = () => {
         size={"large"}
         aria-label="Mail"
         style={{ backgroundColor:"#fff" }}
+        href='mailto:ayeminaung.mf@gmail.com'
+        target="_blank"
       >
         <MailOutlineIcon sx={{ fontSize: 30 }} />
       </IconButton>
@@ -54,6 +61,8 @@ const HeroSection = () => {
         size={"large"}
         aria-label="Telegram"
         style={{ backgroundColor:"#fff" }}
+        href='https://t.me/yasuo_blah'
+        target="_blank"
       >
         <TelegramIcon sx={{ fontSize: 30 }} />
       </IconButton>

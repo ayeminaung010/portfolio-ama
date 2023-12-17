@@ -1,10 +1,11 @@
+import HashSpinner from '@/components/Spinner/HashSpinner'
 import React from 'react'
 
 const loading = () => {
   return (
-    <div>
-      Loading..
-    </div>
+    <>
+      <HashSpinner/>
+    </>
   )
 }
 

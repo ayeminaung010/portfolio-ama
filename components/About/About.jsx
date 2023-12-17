@@ -1,0 +1,38 @@
+import { Grid, Typography } from "@mui/material";
+import Image from "next/image";
+
+const About = () => {
+  return (
+    <div className="container">
+      <Grid container spacing={2} mt={5}>
+        <Grid item xs={12}>
+          <Typography variant="p">
+            My name is Aye Min Aung. I am 21 years old. As a junior web
+            developer with strong foundation in HTML, CSS, JavaScript, I am
+            willing to work as a developer in order to gain experience and try
+            my skills out in your company. I am currently learning Spring Boot
+            and Next Js.I am motivated and eager to learn, and I believe that
+            this is an excellent opportunity for me to make a positive
+            contribution to your company.
+          </Typography>
+        </Grid>
+        <Grid
+          container
+          item
+          xs={12}
+          justifyContent="center"
+          alignItems="center"
+        >
+          <Image
+            src="/svg/computer.svg"
+            width={350}
+            height={200}
+            alt="profile image"
+          />
+        </Grid>
+      </Grid>
+    </div>
+  );
+};
+
+export default About;
