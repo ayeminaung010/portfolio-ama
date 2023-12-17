@@ -5,16 +5,18 @@ import { AnimatePresence } from "framer-motion";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { useClickAway } from "react-use";
+import { useTheme } from "next-themes";
 
 const Hamburger = () => {
   const [isOpen, setOpen] = useState(false);
   const ref = useRef(null);
+  const { theme } = useTheme();
 
   useClickAway(ref, () => setOpen(false));
 
   return (
     <div ref={ref}>
-      <Spiral toggled={isOpen} toggle={setOpen} className="z-40" />
+      <Spiral toggled={isOpen} toggle={setOpen} className="z-40" color={`${theme === "dark" ? "white" : "black"}`} />
       <AnimatePresence>
         {isOpen && (
           <motion.div

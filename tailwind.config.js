@@ -33,6 +33,6 @@ module.exports = {
       // secondary : ""
     },
   },
-  plugins: [],
+  plugins: [require('tailwind-scrollbar'),],
   darkMode: "class",
 };

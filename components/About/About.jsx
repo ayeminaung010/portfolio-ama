@@ -7,13 +7,10 @@ const About = () => {
       <Grid container spacing={2} mt={5}>
         <Grid item xs={12}>
           <Typography variant="p">
-            My name is Aye Min Aung. I am 21 years old. As a junior web
-            developer with strong foundation in HTML, CSS, JavaScript, I am
-            willing to work as a developer in order to gain experience and try
-            my skills out in your company. I am currently learning Spring Boot
-            and Next Js.I am motivated and eager to learn, and I believe that
-            this is an excellent opportunity for me to make a positive
-            contribution to your company.
+          I am a self-motivated frontend web developer. I am flexible and always eager to learn new technologies .
+          I am a quick learner and collaborate closely with clients to create efficient, scalable, and user-friendly solutions that solve real-world problems.
+          I have a strong background in HTML, CSS, JavaScript, and React. I am also proficient in Git, GitHub, and other project management tools.
+          I am passionate about web development and I am always looking for new challenges. I am confident that I can make a positive contribution to any team and I am excited to see what the future holds for me.
           </Typography>
         </Grid>
         <Grid
