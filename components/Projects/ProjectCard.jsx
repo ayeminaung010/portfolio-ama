@@ -1,50 +1,48 @@
-import { Badge, Button, Grid, Stack } from "@mui/material";
+import { Badge, Button, Grid } from "@mui/material";
 import Image from "next/image";
 
-const ProjectCard = () => {
+const ProjectCard = ({project}) => {
   return (
-    <div className="max-w-sm rounded overflow-hidden shadow-md hover:shadow-gold  hover:shadow-sm">
+    <div className="max-w-sm w-9/12 rounded overflow-hidden shadow-md hover:shadow-gold  hover:shadow-sm">
       <div className="relative h-48 overflow-hidden">
         <Image
-          src="/images/cat_photo.jpg"
+          src={project?.image}
           alt="Sunset in the mountains"
           layout="fill"
           objectFit="cover"
           className="duration-500 ease-in-out   hover:scale-110"
         />
       </div>
-      <div className=" py-3">
+      <div className=" flex flex-col justify-between gap-5">
         <div className="px-6 py-4">
-          <div className="font-bold text-xl mb-2">The Coldest Sunset</div>
+          <div className="font-bold text-xl mb-2">{project?.title}</div>
           <p className="text-gray-700 text-base">
-            Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-            Voluptatibus quia, nulla! Maiores et perferendis eaque,
-            exercitationem praesentium nihil.
+            {project?.description}
           </p>
         </div>
         <Grid container spacing={3} px={6} justifyContent={"start"}>
-          <Grid item xs={3}>
-            <Badge color="warning" badgeContent="React" />
-          </Grid>
-          <Grid item xs={3}>
-            <Badge color="warning" badgeContent="Next.js" />
-          </Grid>
-          <Grid item xs={3}>
-            <Badge color="warning" badgeContent="Tailwind" />
-          </Grid>
+          {
+            project?.tech_stack?.map((tag,index)=>(
+              <Grid item xs={3} key={index}>
+                <Badge color="warning" badgeContent={tag} />
+              </Grid>
+            ))
+          }
         </Grid>
-        <div className="px-6 pt-4 pb-2 flex gap-4 justify-between flex-wrap">
+        <div className="px-6  pb-2 flex gap-4 justify-between flex-wrap">
           <Button
-            href="http://www.google.com"
+            href={project?.github_link}
             variant="outlined"
             color="warning"
+            target="_blank"
           >
             Code
           </Button>
           <Button
-            href="http://www.google.com"
+            href={project?.demo_link }
             variant="outlined"
             color="warning"
+            target="_blank"
           >
             Demo
           </Button>
