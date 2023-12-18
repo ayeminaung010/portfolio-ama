@@ -10,7 +10,7 @@ const Index = () => {
       <div className=" container mx-auto mt-6">
         <Stack display={'flex'} flexDirection={'row'} gap={5}  flexWrap={'wrap'} justifyContent={'center'}>
         {
-            projects?.map((project, index) => (
+            projects?.map((project) => (
               <ProjectCard key={project.id} project={project} />
             ))
           }
