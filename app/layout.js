@@ -14,7 +14,7 @@ const firaSans = Fira_Sans({
 export const metadata = {
   title: "Personal Portfolio | Aye Min Aung",
   description:
-    "I am a junior web developer with 4 months and some remote job experience.",
+    "I am a junior fontend/backend developer and some remote job experience.",
 };
 
 export default function RootLayout({ children }) {

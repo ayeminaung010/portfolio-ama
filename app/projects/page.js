@@ -3,6 +3,12 @@ import Title from "@/components/Title/Title";
 import { projects } from "@/lib/data";
 import { Stack } from "@mui/material";
 
+export const metadata = {
+  title: "Projects Experience | Aye Min Aung",
+  description:
+    "That's my own projects and also studied from classes .Future i'll created more than now..",
+};
+
 const Index = () => {
   return (
     <Stack>
