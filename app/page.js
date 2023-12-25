@@ -13,6 +13,7 @@ export default function Home() {
         <Image src="/svg/homePeople.svg"
         width={500}
         height={300}
+        priority="low"
         alt="hero img"/>
       </div>
       <Contact/>

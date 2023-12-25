@@ -3,6 +3,8 @@ import { Fira_Sans } from "next/font/google";
 import Head from "next/head";
 import Provider from "./Provider";
 import "./globals.css";
+import { ToastContainer } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const firaSans = Fira_Sans({
   weight: ["400", "500", "600", "800"],
@@ -29,6 +31,18 @@ export default function RootLayout({ children }) {
       {/* scrollbar tailwind css */}
       <body className={` bg-gray-50 text-gray-950 relative container-md scrollbar-thin scrollbar-thumb-black scrollbar-track-white`}>
         <Provider>
+        <ToastContainer
+          position="top-center"
+          autoClose={5000}
+          hideProgressBar={false}
+          newestOnTop={false}
+          closeOnClick
+          rtl={false}
+          pauseOnFocusLoss
+          draggable
+          pauseOnHover
+          theme="light"
+          />
           <Header />
           {children}
         </Provider>
