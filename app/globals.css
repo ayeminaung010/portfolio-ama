@@ -7,9 +7,15 @@
         @apply border-b-4 border-gold
     }
     .mobileNavItem {
-        @apply py-2 rounded-md border-s ps-4 border-white hover:border-gold  hover:shadow-md hover:text-gold duration-200 transition-all
+        @apply py-2 rounded-md border-s ps-4 border-white hover:border-gold   hover:shadow-md hover:text-gold duration-200 transition-all
+    }
+    .lightNavItem {
+        @apply py-2 rounded-md border-s ps-4 border-white hover:border-white   hover:shadow-md  duration-200 transition-all
     }
     .badge{
         @apply py-1 px-3 bg-gold rounded-full
+    }
+    .contact-input{
+        @apply w-full rounded-md p-2  outline-none focus:outline-gold outline-dotted bg-gray text-black dark:bg-black dark:text-white
     }
 }
