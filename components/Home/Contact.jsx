@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import emailjs from '@emailjs/browser';
 import LocalPhoneOutlinedIcon from "@mui/icons-material/LocalPhoneOutlined";
 import MarkEmailReadOutlinedIcon from "@mui/icons-material/MarkEmailReadOutlined";
@@ -9,6 +10,7 @@ import { useRef } from "react";
 import { useForm } from "react-hook-form";
 import { toast } from 'react-toastify';
 import Title from "../Title/Title";
+import { CircularProgress } from '@mui/material';
 
 const Contact = () => {
   const {
@@ -18,6 +20,7 @@ const Contact = () => {
     reset,
     formState: { errors },
   } = useForm()
+  const [loading, setLoading] = useState(false);
 
   const service_id = 'service_9talc7j';
   const template_id = 'template_yu1cyn3';
@@ -25,15 +28,18 @@ const Contact = () => {
 
   const form = useRef();
   const onSubmit = (data) => {
+    setLoading(true);
     emailjs.sendForm(service_id, template_id, form.current, public_key)
     .then((result) => {
         if(result.text === "OK"){
           toast.success('👩‍💻 Message Sent Successfully!');
+          setLoading(false);
           reset();
         }
     }, (error) => {
         console.log(error.text); 
-        alert("Message Sent Failed",error);
+        setLoading(false);
+        toast.error('👩 Message Sent Failed!');
     });
   }
 
@@ -95,9 +101,13 @@ const Contact = () => {
               </small>
             </div>
             <div className=" my-4">
-              <button type="submit" className=" bg-gold px-3 py-2  rounded-md shadow hover:bg-warning hover:border hover:border-white hover:shadow-lg transition-all duration-300">
-                Send
-                <SendIcon className=" ms-3"/>
+              <button type="submit" className=" bg-gold px-3 py-2 w-full rounded-md shadow hover:bg-warning hover:border hover:border-white hover:shadow-lg transition-all duration-300">
+                {
+                  loading ? (<CircularProgress size={20}  />) : (
+                    <span>Send <SendIcon className=" ms-3"/></span>
+                  )
+                }
+                
               </button>
             </div>
           </form>
