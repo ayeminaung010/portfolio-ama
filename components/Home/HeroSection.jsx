@@ -3,7 +3,7 @@ import Typing from "@/components/Typing/Typing";
 import { socialLinks } from "@/lib/data";
 import DownloadIcon from "@mui/icons-material/Download";
 import { Button, IconButton, Stack, Tooltip, Typography } from "@mui/material";
-import { useState } from "react";
+import ContactsIcon from '@mui/icons-material/Contacts';
 
 const style = {
   position: 'absolute',
@@ -18,9 +18,6 @@ const style = {
 };
 
 const HeroSection = () => {
-  const [open, setOpen] = useState(false);
-  const handleOpen = () => setOpen(true);
-  const handleClose = () => setOpen(false);
   return (
     <Stack className=" ">
       <Typography variant="h1" className=" font-bold " gutterBottom>
@@ -57,13 +54,14 @@ const HeroSection = () => {
         >
           Resume
         </Button>
-        {/* <Button
-          variant="contained"
-          endIcon={<ForwardToInboxIcon />}
-          onClick={handleOpen}
+        <Button
+          variant="outlined"
+          endIcon={<ContactsIcon />}
+          color="primary"
+          href="#contact"
         >
           Contact
-        </Button> */}
+        </Button>
       </Stack>
     </Stack>
   );

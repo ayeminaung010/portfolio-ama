@@ -21,7 +21,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${firaSans.className} dark`}>
+    <html lang="en" className={`${firaSans.className} dark scroll-smooth`}>
       <Head>
         <link
           rel="stylesheet"

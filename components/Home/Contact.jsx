@@ -1,16 +1,16 @@
-import { useState } from 'react';
 import emailjs from '@emailjs/browser';
 import LocalPhoneOutlinedIcon from "@mui/icons-material/LocalPhoneOutlined";
 import MarkEmailReadOutlinedIcon from "@mui/icons-material/MarkEmailReadOutlined";
 import SendIcon from "@mui/icons-material/Send";
 import ShareLocationOutlinedIcon from "@mui/icons-material/ShareLocationOutlined";
+import { CircularProgress } from '@mui/material';
 import Image from "next/image";
 import Link from "next/link";
-import { useRef } from "react";
+import { useRef, useState } from 'react';
 import { useForm } from "react-hook-form";
 import { toast } from 'react-toastify';
 import Title from "../Title/Title";
-import { CircularProgress } from '@mui/material';
+
 
 const Contact = () => {
   const {
@@ -44,7 +44,7 @@ const Contact = () => {
   }
 
   return (
-    <div className=" my-16">
+    <div className=" my-16" id='contact'>
       <Title title="Get In Touch" />
       <div className="text-center mt-2">
         <p>Don&apos;t be Hesitate To Contact Me</p>
