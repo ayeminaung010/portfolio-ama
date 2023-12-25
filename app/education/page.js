@@ -3,6 +3,11 @@ import Title from '@/components/Title/Title'
 import { Stack } from '@mui/material'
 import React from 'react'
 
+export const metadata = {
+  title: "Educational Background | Aye Min Aung",
+  description:
+    "I was passed matriculation exam at 2017-2018 in Myanmar.Then i was joined Government Technical Institute (Mawlamyine) as a electronic communication student.",
+};
 
 const Index = () => {
   return (

@@ -2,6 +2,12 @@ import SkillShow from '@/components/Skills/SkillShow';
 import Title from '@/components/Title/Title';
 import { Stack } from '@mui/material';
 
+export const metadata = {
+  title: "Professional Skills | Aye Min Aung",
+  description:
+    "My Professional has strong foundataion at programming and web development design/developing...",
+};
+
 const Index = () => {
   return (
     <Stack className=' container'>

@@ -24,9 +24,9 @@ const Hamburger = () => {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.5 }}
-            className=" fixed left-0 shadow-4xl z-40 right-0 top-[4.5rem] p-5 pt-0 bg-black shadow"
+            className=" fixed left-0 shadow-4xl z-40 right-0 top-[4.5rem] p-5 pt-0 bg-gold dark:bg-black shadow"
           >
-            <ul className=" flex gap-6 mt-4 flex-wrap flex-col py-5 text-center">
+            <ul className=" flex gap-6 mt-4 flex-wrap flex-col py-5 text-start">
               <Link href={"/"}>
                 <li className=" mobileNavItem">Home</li>
               </Link>
