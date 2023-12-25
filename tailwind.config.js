@@ -30,7 +30,7 @@ module.exports = {
       warning: "#f1c40f",
       info: "#3498db",
       white: "#ffffff",
-      // secondary : ""
+      gray : "#bdc3c8",
     },
   },
   plugins: [require('tailwind-scrollbar'),],

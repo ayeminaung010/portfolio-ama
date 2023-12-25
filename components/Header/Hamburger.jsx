@@ -1,11 +1,10 @@
 "use client";
-import React, { useRef, useState } from "react";
+import { AnimatePresence, motion } from "framer-motion";
 import { Spiral } from "hamburger-react";
-import { AnimatePresence } from "framer-motion";
-import { motion } from "framer-motion";
-import Link from "next/link";
-import { useClickAway } from "react-use";
 import { useTheme } from "next-themes";
+import Link from "next/link";
+import { useRef, useState } from "react";
+import { useClickAway } from "react-use";
 
 const Hamburger = () => {
   const [isOpen, setOpen] = useState(false);
@@ -27,26 +26,26 @@ const Hamburger = () => {
             className=" fixed left-0 shadow-4xl z-40 right-0 top-[4.5rem] p-5 pt-0 bg-gold dark:bg-black shadow"
           >
             <ul className=" flex gap-6 mt-4 flex-wrap flex-col py-5 text-start">
-              <Link href={"/"}>
-                <li className=" mobileNavItem">Home</li>
+            <Link href={"/"}>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Home</li>
               </Link>
               <Link href={"/about"}>
-                <li className=" mobileNavItem">About</li>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>About</li>
               </Link>
               <Link href={"/skills"}>
-                <li className=" mobileNavItem">Skills</li>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Skills</li>
               </Link>
               <Link href={"/education"}>
-                <li className=" mobileNavItem">Education</li>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Education</li>
               </Link>
               <Link href={"/experience"}>
-                <li className=" mobileNavItem">Experience</li>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Experience</li>
               </Link>
               <Link href={"/project"}>
-                <li className=" mobileNavItem">Project</li>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Project</li>
               </Link>
               <Link href={"/contact"}>
-                <li className=" mobileNavItem">Contact</li>
+                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Contact</li>
               </Link>
             </ul>
           </motion.div>
