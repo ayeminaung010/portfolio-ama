@@ -1,10 +1,10 @@
 import Header from "@/components/Header/Header";
 import { Fira_Sans } from "next/font/google";
 import Head from "next/head";
-import Provider from "./Provider";
-import "./globals.css";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import Provider from "./Provider";
+import "./globals.css";
 
 const firaSans = Fira_Sans({
   weight: ["400", "500", "600", "800"],
@@ -16,7 +16,7 @@ const firaSans = Fira_Sans({
 export const metadata = {
   title: "Personal Portfolio | Aye Min Aung",
   description:
-    "I am a junior fontend/backend developer and some remote job experience.",
+    "I am a junior fontend/backend developer and have some remote jobs experiences.",
 };
 
 export default function RootLayout({ children }) {

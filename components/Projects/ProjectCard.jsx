@@ -42,7 +42,8 @@ const ProjectCard = ({ project }) => {
           >
             Code
           </Button>
-          <Button
+          {
+            project?.demo_link && <Button
             href={project?.demo_link}
             variant="contained"
             color="warning"
@@ -51,6 +52,7 @@ const ProjectCard = ({ project }) => {
           >
             Demo
           </Button>
+          }
         </div>
       </div>
     </div>
