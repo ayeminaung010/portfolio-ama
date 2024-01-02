@@ -1,9 +1,9 @@
-import { Badge, Button, Grid, Stack } from "@mui/material";
+import GitHubIcon from "@mui/icons-material/GitHub";
+import VisibilityIcon from "@mui/icons-material/Visibility";
+import { Button, Grid, Stack } from "@mui/material";
 import Image from "next/image";
-import VisibilityIcon from '@mui/icons-material/Visibility';
-import GitHubIcon from '@mui/icons-material/GitHub';
 
-const ProjectCard = ({ project }) => {
+const ProjectCard = ({ project, totalProjects }) => {
   return (
     <div className="max-w-sm w-9/12 rounded overflow-hidden shadow-md hover:shadow-gold  hover:shadow-sm">
       <div className="relative h-48  overflow-hidden">
@@ -42,17 +42,17 @@ const ProjectCard = ({ project }) => {
           >
             Code
           </Button>
-          {
-            project?.demo_link && <Button
-            href={project?.demo_link}
-            variant="contained"
-            color="warning"
-            target="_blank"
-            endIcon={<VisibilityIcon />}
-          >
-            Demo
-          </Button>
-          }
+          {project?.demo_link && (
+            <Button
+              href={project?.demo_link}
+              variant="contained"
+              color="warning"
+              target="_blank"
+              endIcon={<VisibilityIcon />}
+            >
+              Demo
+            </Button>
+          )}
         </div>
       </div>
     </div>

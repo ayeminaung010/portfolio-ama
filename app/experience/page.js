@@ -1,8 +1,7 @@
-import ExpCard from '@/components/Experience/ExpCard'
-import Title from '@/components/Title/Title'
-import { Stack } from '@mui/material'
-import React from 'react'
-
+import ExpCard from "@/components/Experience/ExpCard";
+import Title from "@/components/Title/Title";
+import { Stack } from "@mui/material";
+import PageTransitionProvider from "../PageTransitionProvider";
 
 export const metadata = {
   title: "Professional Experience | Aye Min Aung",
@@ -13,12 +12,14 @@ export const metadata = {
 const Index = () => {
   return (
     <Stack>
-        <Title title="Experience"  />
-        <div className='mt-5 '>
-          <ExpCard/>
-        </div>
+      <Title title="Experience" />
+      <div className="mt-5 ">
+        <PageTransitionProvider>
+          <ExpCard />
+        </PageTransitionProvider>
+      </div>
     </Stack>
-  )
-}
+  );
+};
 
-export default Index
+export default Index;
