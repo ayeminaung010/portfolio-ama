@@ -2,6 +2,7 @@ import ProjectCard from "@/components/Projects/ProjectCard";
 import Title from "@/components/Title/Title";
 import { backendProjects, projects } from "@/lib/data";
 import { Stack } from "@mui/material";
+import PageTransitionProvider from "../PageTransitionProvider";
 
 export const metadata = {
   title: "Projects Experience | Aye Min Aung",
@@ -11,7 +12,7 @@ export const metadata = {
 
 const Index = () => {
   return (
-    <Stack>
+    <PageTransitionProvider>
       <Title title="Frontend Projects" />
       <div className=" container mx-auto mt-6">
         <Stack
@@ -22,7 +23,7 @@ const Index = () => {
           justifyContent={"center"}
         >
           {projects?.map((project) => (
-            <ProjectCard key={project.id} project={project} />
+            <ProjectCard key={project.id} project={project} totalProjects={projects.length} />
           ))}
         </Stack>
       </div>
@@ -41,7 +42,7 @@ const Index = () => {
           ))}
         </Stack>
       </div>
-    </Stack>
+    </PageTransitionProvider>
   );
 };
 

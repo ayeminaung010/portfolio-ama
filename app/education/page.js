@@ -2,6 +2,7 @@ import EduTimeLine from '@/components/Education/EduTimeLine'
 import Title from '@/components/Title/Title'
 import { Stack } from '@mui/material'
 import React from 'react'
+import PageTransitionProvider from '../PageTransitionProvider';
 
 export const metadata = {
   title: "Educational Background | Aye Min Aung",
@@ -13,7 +14,9 @@ const Index = () => {
   return (
     <Stack >
       <Title title="Education"  />
+      <PageTransitionProvider>
       <EduTimeLine />
+      </PageTransitionProvider>
     </Stack>
   )
 }

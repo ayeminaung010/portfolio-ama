@@ -5,6 +5,7 @@ import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 import Provider from "./Provider";
 import "./globals.css";
+import PageTransitionProvider from "./PageTransitionProvider";
 
 const firaSans = Fira_Sans({
   weight: ["400", "500", "600", "800"],
@@ -16,7 +17,7 @@ const firaSans = Fira_Sans({
 export const metadata = {
   title: "Personal Portfolio | Aye Min Aung",
   description:
-    "I am a junior fontend/backend developer and have some remote jobs experiences.",
+    "I am a junior fontend/backend developer and have some remote job experiences.",
 };
 
 export default function RootLayout({ children }) {
@@ -44,7 +45,9 @@ export default function RootLayout({ children }) {
           theme="light"
           />
           <Header />
-          {children}
+          <PageTransitionProvider>
+            {children}
+          </PageTransitionProvider>
         </Provider>
       </body>
     </html>
