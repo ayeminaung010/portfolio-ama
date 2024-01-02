@@ -13,7 +13,7 @@ const SkillShow = () => {
         These are some of the major languages, technologies, tools and platforms
         I have worked with:
       </Typography>
-      <Stack>
+      <Stack >
         <Typography variant="h5" my={2} fontWeight={"600"}>
           Frontend
         </Typography>

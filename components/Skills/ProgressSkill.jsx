@@ -4,7 +4,7 @@ import Image from "next/image";
 const ProgressSkill = (props) => {
   const { skills } = props;
   return (
-    <Grid container spacing={2}>
+    <Grid container xs={{justify: "center"}}  spacing={2}>
       {skills?.map((skill, index) => (
         <Grid item xs={12} md={4} key={index}>
           <div className=" flex gap-3 items-center h-20 p-3  border-warning hover:shadow-lg dark:border-white border-2 rounded-md hover:border-gold max-w-md">

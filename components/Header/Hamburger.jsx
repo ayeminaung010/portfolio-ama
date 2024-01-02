@@ -26,26 +26,23 @@ const Hamburger = () => {
             className=" fixed left-0 shadow-4xl z-40 right-0 top-[4.5rem] p-5 pt-0 bg-gold dark:bg-black shadow"
           >
             <ul className=" flex gap-6 mt-4 flex-wrap flex-col py-5 text-start">
-            <Link href={"/"}>
+            <Link href={"/"} ref={ref}>
                 <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Home</li>
               </Link>
-              <Link href={"/about"}>
+              <Link href={"/about"} ref={ref}>
                 <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>About</li>
               </Link>
-              <Link href={"/skills"}>
+              <Link href={"/skills"} ref={ref}>
                 <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Skills</li>
               </Link>
-              <Link href={"/education"}>
+              <Link href={"/education"} ref={ref}>
                 <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Education</li>
               </Link>
-              <Link href={"/experience"}>
+              <Link href={"/experience"} ref={ref}>
                 <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Experience</li>
               </Link>
-              <Link href={"/project"}>
+              <Link href={"/projects"} ref={ref}>
                 <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Project</li>
-              </Link>
-              <Link href={"/contact"}>
-                <li className={` ${theme === "dark" ? "mobileNavItem" : "lightNavItem"}`}>Contact</li>
               </Link>
             </ul>
           </motion.div>
