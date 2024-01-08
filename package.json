@@ -17,6 +17,7 @@
     "@mui/material": "^5.14.20",
     "@mui/styles": "^5.15.0",
     "@radix-ui/react-dialog": "^1.0.5",
+    "@vercel/analytics": "^1.1.1",
     "class-variance-authority": "^0.7.0",
     "clsx": "^2.1.0",
     "framer-motion": "^10.16.16",

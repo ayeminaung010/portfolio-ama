@@ -6,6 +6,7 @@ import "react-toastify/dist/ReactToastify.css";
 import Provider from "./Provider";
 import "./globals.css";
 import PageTransitionProvider from "./PageTransitionProvider";
+import { Analytics } from '@vercel/analytics/react';
 
 const firaSans = Fira_Sans({
   weight: ["400", "500", "600", "800"],
@@ -73,6 +74,7 @@ export default function RootLayout({ children }) {
             {children}
           </PageTransitionProvider>
         </Provider>
+        <Analytics />
       </body>
     </html>
   );
