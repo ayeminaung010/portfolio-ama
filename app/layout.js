@@ -25,6 +25,23 @@ export const metadata = {
   title: "Personal Portfolio | Aye Min Aung",
   description:
     "I am a junior fontend/backend developer and have some remote job experiences.",
+    //add twitter and facebook seo
+    twitter: {
+      card: "summary_large_image",
+      site: "@AYEMINA80585804",
+      creator: "@AYEMINA80585804",
+      title: "Personal Portfolio | Aye Min Aung",
+      description: "I am a junior fontend/backend developer and have some remote job experiences.",
+      image: "/images/seo/seo_img.jpg",
+    },
+    facebook: {
+      card: "summary_large_image",
+      site: "@ama.yasuo",
+      creator: "@ama.yasuo",
+      title: "Personal Portfolio | Aye Min Aung",
+      description: "I am a junior fontend/backend developer and have some remote job experiences.",
+      image: "/images/seo/seo_img.jpg",
+    },
 };
 
 export default function RootLayout({ children }) {
