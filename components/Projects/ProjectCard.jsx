@@ -1,11 +1,22 @@
+"use client";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import VisibilityIcon from "@mui/icons-material/Visibility";
 import { Button, Grid, Stack } from "@mui/material";
 import Image from "next/image";
+import {
+  Drawer,
+  DrawerClose,
+  DrawerContent,
+  DrawerDescription,
+  DrawerFooter,
+  DrawerHeader,
+  DrawerTitle,
+  DrawerTrigger,
+} from "@/components/ui/drawer";
 
 const ProjectCard = ({ project, totalProjects }) => {
   return (
-    <div className="max-w-sm w-9/12 rounded overflow-hidden shadow-md hover:shadow-gold  hover:shadow-sm">
+    <div className="max-w-sm  md:w-9/12 rounded overflow-hidden shadow-md hover:shadow-gold  hover:shadow-sm">
       <div className="relative h-48  overflow-hidden">
         <Image
           src={project?.image}
@@ -52,6 +63,45 @@ const ProjectCard = ({ project, totalProjects }) => {
             >
               Demo
             </Button>
+          )}
+          {project?.showDetail && (
+            <Drawer>
+              <DrawerTrigger asChild>
+                <button className=" custom-btn">Details</button>
+              </DrawerTrigger>
+              <DrawerContent>
+                <div className=" flex flex-wrap justify-center">
+                  <div className="mx-auto  ">
+                    {project?.modules.map((p, index) => (
+                      <DrawerHeader key={index}>
+                        <DrawerTitle className=" uppercase">
+                          {p}&apos;s Modules
+                        </DrawerTitle>
+                        <DrawerDescription>
+                          {p === "admin" ? (
+                            <div className="">
+                              {project?.features?.admin?.map(
+                                (feature, index) => (
+                                  <li key={index}>{feature}</li>
+                                )
+                              )}
+                            </div>
+                          ) : (
+                            <div className="">
+                              {project?.features?.user?.map(
+                                (feature, index) => (
+                                  <li key={index}>{feature}</li>
+                                )
+                              )}
+                            </div>
+                          )}
+                        </DrawerDescription>
+                      </DrawerHeader>
+                    ))}
+                  </div>
+                </div>
+              </DrawerContent>
+            </Drawer>
           )}
         </div>
       </div>

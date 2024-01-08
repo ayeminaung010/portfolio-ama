@@ -1,5 +1,5 @@
 import Header from "@/components/Header/Header";
-import { Fira_Sans } from "next/font/google";
+import { Fira_Sans, Space_Grotesk } from "next/font/google";
 import Head from "next/head";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -14,6 +14,13 @@ const firaSans = Fira_Sans({
   display: "swap",
 });
 
+const SpaceGrotesk = Space_Grotesk({
+  weight: ["400", "500", "600", "700"],
+  style: ["normal"],
+  subsets: ["latin"],
+  display: "swap"
+})
+
 export const metadata = {
   title: "Personal Portfolio | Aye Min Aung",
   description:
@@ -22,7 +29,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${firaSans.className} dark scroll-smooth`}>
+    <html lang="en" className={`${SpaceGrotesk.className} dark scroll-smooth`}>
       <Head>
         <link
           rel="stylesheet"
