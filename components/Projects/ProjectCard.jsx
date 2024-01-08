@@ -67,7 +67,7 @@ const ProjectCard = ({ project, totalProjects }) => {
           {project?.showDetail && (
             <Drawer>
               <DrawerTrigger asChild>
-                <Button variant="contained" color="warning"> Details</Button>
+                <button className=" custom-btn">Details</button>
               </DrawerTrigger>
               <DrawerContent>
                 <div className=" flex flex-wrap justify-center">
