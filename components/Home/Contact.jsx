@@ -68,7 +68,7 @@ const Contact = () => {
               <label htmlFor="">Subject</label>
               <input
                 type="text"
-                placeholder="Enter your subject"
+                placeholder="Enter subject"
                 className="contact-input "
                 {...register("subject",{ required: "Subject is required" })}
               />
@@ -125,19 +125,22 @@ const Contact = () => {
             <div className=" flex flex-wrap  flex-col gap-5">
               <div className="">
                 <ShareLocationOutlinedIcon fontSize={"large"} />{" "}
-                <span>SanChaung Township , Yangon , Myanmar</span>
+                <span>Chiang Rai , Thailand</span>
               </div>
               <div className="">
                 <LocalPhoneOutlinedIcon fontSize={"large"} />{" "}
                 <span>
-                  <Link href="tel:+959987100251">+959 987100251</Link>
+                  <Link href="tel:+959987100251">+959 987100251 |</Link>
+                </span>
+                <span>
+                  <Link href="tel:+66611490027"> +66 611490027 </Link>
                 </span>
               </div>
               <div className="">
                 <MarkEmailReadOutlinedIcon fontSize={"large"} />{" "}
                 <span>
-                  <Link href="mailto:ayeminaung.mf@gmail.com">
-                    ayeminaung.mf@gmail.com
+                  <Link href="mailto:ayeminaung11.ama@gmail.com">
+                    ayeminaung11.ama@gmail.com
                   </Link>
                 </span>
               </div>

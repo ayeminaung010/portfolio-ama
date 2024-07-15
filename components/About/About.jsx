@@ -9,7 +9,7 @@ const About = () => {
           <Typography variant="p">
           I am a self-motivated frontend web developer. I am flexible and always eager to learn new technologies .
           I am a quick learner and collaborate closely with clients to create efficient, scalable, and user-friendly solutions that solve real-world problems.
-          I have a strong background in HTML, CSS, JavaScript, and React. I am also proficient in Git, GitHub, and other project management tools.
+          I have a strong background in HTML, CSS, JavaScript. I am also proficient in Git, GitHub, and other project management tools.
           I am passionate about web development and I am always looking for new challenges. I am confident that I can make a positive contribution to any team and I am excited to see what the future holds for me.
           </Typography>
         </Grid>

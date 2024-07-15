@@ -13,9 +13,16 @@ const Index = () => {
   return (
     <Stack>
       <Title title="Experience" />
-      <div className="mt-5 ">
+      <div className="mt-5 container ">
         <PageTransitionProvider>
-          <ExpCard />
+          <ExpCard
+            companyName="Tech Solutions Inc."
+            positionName="Senior Software Engineer"
+            duration="Jan 2020 - Present"
+            location="New York, NY"
+            responsibilities="Developed and maintained web applications using React and Node.js. Led a team of 5 developers to successfully deliver projects on time and within budget."
+            projectName="Inventory Management System"
+          />
         </PageTransitionProvider>
       </div>
     </Stack>

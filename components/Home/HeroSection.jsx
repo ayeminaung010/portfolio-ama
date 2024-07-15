@@ -49,7 +49,7 @@ const HeroSection = () => {
           variant="contained"
           color="warning"
           endIcon={<DownloadIcon />}
-          href="https://drive.google.com/file/d/10D_BQ269zTTfCuHnwrs-AHxbmue0Kno-/view?usp=drivesdk"
+          href="https://drive.google.com/file/d/1UrhTH4O9bocW3-zZCSe498dgfH4usnos/view?usp=sharing"
           target="_blank"
         >
           Resume

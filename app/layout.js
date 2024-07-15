@@ -43,6 +43,18 @@ export const metadata = {
       description: "I am a junior fontend/backend developer and have some remote job experiences.",
       image: "/images/seo/seo_img.jpg",
     },
+    metadataBase: new URL('http://localhost:3000/'),
+    canonical: {
+      home: '/',
+      about: '/about',
+      skills: '/skills',
+      education: '/education',
+      experience: '/experience',
+      projects: '/projects'
+    },
+    openGraph: {
+      images: '/images/seo/seo_img.jpg',
+    },
 };
 
 export default function RootLayout({ children }) {
