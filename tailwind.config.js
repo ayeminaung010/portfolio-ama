@@ -1,6 +1,8 @@
 /** @type {import('tailwindcss').Config} */
+const colors = require('tailwindcss/colors');
+
 module.exports = {
-  darkMode: ["class"],
+  darkMode: "class",
   content: [
     './pages/**/*.{js,jsx}',
     './components/**/*.{js,jsx}',
@@ -19,12 +21,9 @@ module.exports = {
     extend: {
       colors: {
         gold: "#f39c12",
-        black: "#000000",
         danger: "#e74c3c",
         warning: "#f1c40f",
         info: "#3498db",
-        white: "#ffffff",
-        gray : "#bdc3c8",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -80,5 +79,8 @@ module.exports = {
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [
+    require("tailwindcss-animate"),
+    require("tailwind-scrollbar")
+  ],
 }

@@ -1,12 +1,12 @@
 import Header from "@/components/Header/Header";
+import { Analytics } from '@vercel/analytics/react';
 import { Fira_Sans, Space_Grotesk } from "next/font/google";
 import Head from "next/head";
 import { ToastContainer } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
-import Provider from "./Provider";
 import "./globals.css";
 import PageTransitionProvider from "./PageTransitionProvider";
-import { Analytics } from '@vercel/analytics/react';
+import Provider from "./Provider";
 
 const firaSans = Fira_Sans({
   weight: ["400", "500", "600", "800"],
@@ -25,37 +25,73 @@ const SpaceGrotesk = Space_Grotesk({
 export const metadata = {
   title: "Personal Portfolio | Aye Min Aung",
   description:
-    "I am a junior fontend/backend developer and have some remote job experiences.",
-    //add twitter and facebook seo
-    twitter: {
-      card: "summary_large_image",
-      site: "@AYEMINA80585804",
-      creator: "@AYEMINA80585804",
-      title: "Personal Portfolio | Aye Min Aung",
-      description: "I am a junior fontend/backend developer and have some remote job experiences.",
-      image: "/images/seo/seo_img.jpg",
-    },
-    facebook: {
-      card: "summary_large_image",
-      site: "@ama.yasuo",
-      creator: "@ama.yasuo",
-      title: "Personal Portfolio | Aye Min Aung",
-      description: "I am a junior fontend/backend developer and have some remote job experiences.",
-      image: "/images/seo/seo_img.jpg",
-    },
-    metadataBase: new URL('http://localhost:3000/'),
-    canonical: {
-      home: '/',
-      about: '/about',
-      skills: '/skills',
-      education: '/education',
-      experience: '/experience',
-      projects: '/projects'
-    },
-    openGraph: {
-      images: '/images/seo/seo_img.jpg',
-    },
+    "I am a junior frontend/backend developer and have some remote job experiences.",
+  twitter: {
+    card: "summary_large_image",
+    site: "@AYEMINA80585804",
+    creator: "@AYEMINA80585804",
+    title: "Personal Portfolio | Aye Min Aung",
+    description: "I am a junior frontend/backend developer and have some remote job experiences.",
+    image: "/images/seo/seo_img.jpg",
+  },
+  facebook: {
+    card: "summary_large_image",
+    site: "@ama.yasuo",
+    creator: "@ama.yasuo",
+    title: "Personal Portfolio | Aye Min Aung",
+    description: "I am a junior frontend/backend developer and have some remote job experiences.",
+    image: "/images/seo/seo_img.jpg",
+  },
+  metadataBase: new URL('http://localhost:3000/'),
+  canonical: {
+    home: '/',
+    about: '/about',
+    skills: '/skills',
+    education: '/education',
+    experience: '/experience',
+    projects: '/projects'
+  },
+  openGraph: {
+    images: '/images/seo/seo_img.jpg',
+  },
 };
+
+// Footer component
+function Footer() {
+  return (
+    <footer className="mt-auto py-8 px-4 border-t border-gray-200 dark:border-gray-800">
+      <div className="container mx-auto">
+        <div className="flex flex-col md:flex-row justify-between items-center">
+          <div className="mb-4 md:mb-0">
+            <p className="text-sm text-gray-600 dark:text-gray-400">
+              © {new Date().getFullYear()} Aye Min Aung. All rights reserved.
+            </p>
+          </div>
+          <div className="flex space-x-4">
+            <a 
+              href="#" 
+              className="text-gray-600 hover:text-amber-500 dark:text-gray-400 dark:hover:text-amber-400 transition-colors"
+            >
+              Terms
+            </a>
+            <a 
+              href="#" 
+              className="text-gray-600 hover:text-amber-500 dark:text-gray-400 dark:hover:text-amber-400 transition-colors"
+            >
+              Privacy
+            </a>
+            <a 
+              href="#contact" 
+              className="text-gray-600 hover:text-amber-500 dark:text-gray-400 dark:hover:text-amber-400 transition-colors"
+            >
+              Contact
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}
 
 export default function RootLayout({ children }) {
   return (
@@ -66,25 +102,27 @@ export default function RootLayout({ children }) {
           href="https://fonts.googleapis.com/icon?family=Material+Icons"
         />
       </Head>
-      {/* scrollbar tailwind css */}
-      <body className={` bg-gray-50 text-gray-950 relative container-md scrollbar-thin scrollbar-thumb-black scrollbar-track-white`}>
+      <body className="bg-gray-50 dark:bg-gray-900 text-gray-950 dark:text-gray-50 min-h-screen flex flex-col pt-20">
         <Provider>
-        <ToastContainer
-          position="top-center"
-          autoClose={5000}
-          hideProgressBar={false}
-          newestOnTop={false}
-          closeOnClick
-          rtl={false}
-          pauseOnFocusLoss
-          draggable
-          pauseOnHover
-          theme="light"
+          <ToastContainer
+            position="top-center"
+            autoClose={5000}
+            hideProgressBar={false}
+            newestOnTop={false}
+            closeOnClick
+            rtl={false}
+            pauseOnFocusLoss
+            draggable
+            pauseOnHover
+            theme="colored"
           />
           <Header />
-          <PageTransitionProvider>
-            {children}
-          </PageTransitionProvider>
+          <main className="container mx-auto px-4 sm:px-6 lg:px-8 flex-grow">
+            <PageTransitionProvider>
+              {children}
+            </PageTransitionProvider>
+          </main>
+          <Footer />
         </Provider>
         <Analytics />
       </body>

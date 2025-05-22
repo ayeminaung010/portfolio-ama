@@ -32,6 +32,8 @@
     --input: 214.3 31.8% 91.4%;
     --ring: 222.2 84% 4.9%;
 
+    --gold: 45 93% 47%;
+
     --radius: 0.5rem;
   }
 
@@ -63,6 +65,8 @@
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
     --ring: 212.7 26.8% 83.9%;
+
+    --gold: 45 93% 47%;
   }
 }
 
@@ -70,28 +74,69 @@
   * {
     @apply border-border;
   }
+  
   body {
     @apply bg-background text-foreground;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold;
+  }
+}
+
+/* Apply scrollbar styles within @layer utilities */
+@layer utilities {
+  .custom-scrollbar {
+    @apply scrollbar-thin;
+  }
+  
+  html, body {
+    @apply custom-scrollbar;
   }
 }
 
 @layer components {
   .active {
-    @apply border-b-4 border-gold;
+    @apply border-b-4 border-amber-500;
   }
+  
   .mobileNavItem {
-    @apply py-2 rounded-md border-s ps-4 border-white hover:border-gold   hover:shadow-md hover:text-gold duration-200 transition-all;
+    @apply py-2 rounded-lg border-l-4 pl-4 border-transparent hover:border-amber-500 hover:shadow-md duration-200 transition-all;
   }
+  
   .lightNavItem {
-    @apply py-2 rounded-md border-s ps-4 border-white hover:border-white   hover:shadow-md  duration-200 transition-all;
+    @apply py-2 rounded-lg border-l-4 pl-4 border-transparent hover:border-amber-200 hover:shadow-md duration-200 transition-all;
   }
+  
   .badge {
-    @apply py-1 px-3 bg-gold rounded-full;
+    @apply py-1 px-3 bg-amber-500 text-white rounded-full text-sm font-medium shadow-sm;
   }
+  
   .contact-input {
-    @apply w-full rounded-md p-2  outline-none focus:outline-gold outline-dotted bg-gray text-black dark:bg-black dark:text-white;
+    @apply w-full rounded-lg p-3 outline-none focus:ring-2 focus:ring-amber-500 bg-white transition duration-200 border;
   }
+  
   .custom-btn {
-    @apply px-3 py-2 bg-orange-500 text-white rounded-sm hover:bg-orange-700;
+    @apply px-4 py-2 bg-amber-500 text-white rounded-lg hover:shadow-lg transition-all duration-300 font-medium;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md hover:shadow-xl p-6 transition-all duration-300 border;
+  }
+  
+  .section {
+    @apply py-16;
+  }
+  
+  .gradient-text {
+    @apply text-transparent bg-clip-text bg-gradient-to-r from-amber-500 to-amber-700;
+  }
+  
+  .blur-effect {
+    @apply relative;
+  }
+  
+  .blur-effect::before {
+    @apply content-[''] absolute -z-10 w-full h-full blur-3xl opacity-20 bg-gradient-to-r from-amber-400 to-pink-500;
   }
 }
