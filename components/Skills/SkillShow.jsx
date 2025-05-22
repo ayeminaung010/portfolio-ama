@@ -1,5 +1,6 @@
 import { backendSkills, frontendSkills, useTools } from "@/lib/data";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const SkillShow = () => {
   const container = {
@@ -53,7 +54,15 @@ const SkillShow = () => {
             <div className="relative flex items-start space-x-4">
               {skill.image && (
                 <div className="w-12 h-12 flex-shrink-0 rounded-xl bg-indigo-100 dark:bg-slate-700/50 flex items-center justify-center p-2.5">
-                  <img src={skill.image} alt={skill.name} className="w-full h-full object-contain" />
+                  <div className="relative w-full h-full">
+                    <Image
+                      src={skill.image}
+                      alt={skill.name}
+                      fill
+                      sizes="(max-width: 48px) 100vw"
+                      className="object-contain"
+                    />
+                  </div>
                 </div>
               )}
               <div className="flex-1 min-w-0">

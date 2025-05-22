@@ -23,7 +23,7 @@ const AboutPage = () => {
     {
       icon: <FiHeart className="w-6 h-6" />,
       title: "Why I Code",
-      content: "My passion for coding stems from the ability to create solutions that make a difference. I love the challenge of learning new technologies and pushing the boundaries of what's possible."
+      content: "My passion for coding stems from the ability to create solutions that make a difference. I love the challenge of learning new technologies and pushing the boundaries of what&apos;s possible."
     }
   ];
 
@@ -81,17 +81,17 @@ const AboutPage = () => {
               transition={{ duration: 0.6, delay: 0.6 }}
             >
               <h2 className="text-3xl font-bold mb-6 text-gray-800 dark:text-white">
-                Hello, I'm Aye Min Aung
+                Hello, I&apos;m Aye Min Aung
               </h2>
               <div className="space-y-4 text-gray-600 dark:text-gray-300">
                 <p>
-                  I'm a passionate full-stack developer with a strong foundation in modern web technologies. My journey in software development started with a curiosity about how things work on the internet, and it has evolved into a career where I create impactful digital solutions.
+                  I&apos;m a passionate full-stack developer with a strong foundation in modern web technologies. My journey in software development started with a curiosity about how things work on the internet, and it has evolved into a career where I create impactful digital solutions.
                 </p>
                 <p>
                   With expertise in both frontend and backend development, I specialize in creating seamless, user-centric applications that not only look great but also perform exceptionally well.
                 </p>
                 <p>
-                  When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or sharing my knowledge with the developer community.
+                  When I&apos;m not coding, you&apos;ll find me exploring new technologies, contributing to open-source projects, or sharing my knowledge with the developer community.
                 </p>
               </div>
             </motion.div>
