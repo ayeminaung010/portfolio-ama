@@ -76,7 +76,7 @@ const HeroSection = () => {
                 variant="contained"
                 className="bg-gradient-to-r from-amber-500 to-amber-700 shadow-md hover:shadow-amber-200/50 transition-all duration-300"
                 endIcon={<DownloadIcon />}
-                href="https://drive.google.com/file/d/1UrhTH4O9bocW3-zZCSe498dgfH4usnos/view?usp=sharing"
+                href="https://drive.google.com/file/d/1GsgD64SeDHuarPCowGuX0d5SpR24OkFh/view?usp=sharing"
                 target="_blank"
                 sx={{ borderRadius: '8px', padding: '10px 24px' }}
               >
